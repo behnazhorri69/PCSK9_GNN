@@ -14,4 +14,4 @@ A Graph Neural Network (GNN) for predicting molecular properties (pAffinity) fro
 1. Clone the repository:
 ```bash
 git clone <repository-url>
-cd gnn-molecular-prediction
+cd gnn-molecular-prediction"# PCSK9_GNN" 
