@@ -1,0 +1,8 @@
+# Train a model
+gnn-train --input data/3-Cleaned_IC50.xlsx --output outputs/
+
+# Evaluate a model
+gnn-evaluate --model best_model.pt --data test_data.xlsx
+
+# Make predictions
+gnn-predict --model best_model.pt --smiles "CC(=O)OC1=CC=CC=C1C(=O)O"
